@@ -22,7 +22,7 @@ def record_score(students, reg_no, subject, score):
     if reg_no not in students:
         return False, f"No student found with Reg. No. {reg_no}. Add the student first."
 
-    try:
+    try: # safely raises error
         score = float(score)
     except (TypeError, ValueError):
         return False, "Score must be a number."
