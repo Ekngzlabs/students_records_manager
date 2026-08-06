@@ -6,8 +6,11 @@ Handles creation of student records and JSON persistence.
 
 import json
 import os
+import re
 
 DATA_FILE = "students.json"
+# Expected format: ABC/1234/2025  (institute code / number / year)
+REG_NO_PATTERN = re.compile(r"^[A-Z]{2,5}/\d{3,5}/\d{4}$")
 
 
 def load_students(path=DATA_FILE):
@@ -26,6 +29,10 @@ def save_students(students, path=DATA_FILE):
     with open(path, "w", encoding="utf-8") as f:
         json.dump(students, f, indent=4)
 
+def is_valid_reg_no(reg_no):
+    """Return True if reg_no matches the expected format, e.g. BIT/0012/2025."""
+    return bool(REG_NO_PATTERN.match(reg_no))       
+
 
 def add_student(students, reg_no, name):
     """
@@ -42,6 +49,12 @@ def add_student(students, reg_no, name):
 
     if not reg_no or not name:
         return False, "Registration number and name cannot be empty."
+
+     if not is_valid_reg_no(reg_no):
+        return False, (
+            "Invalid Reg. No. format. Expected something like BIT/0012/2025 "
+            "(institute code / number / year)."
+        )
 
     if reg_no in students:
         return False, f"A student with Reg. No. {reg_no} already exists."
