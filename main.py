@@ -17,7 +17,8 @@ from report import print_report, print_all_reports
 
 
 MENU = """
-======= WELCOME TO STUDENT RECORDS MANAGER =======
+WELCOME TO STUDENT RECORDS  MANAGER v1.0 
+
 1. Add student
 2. Record score
 3. Print one student's report
