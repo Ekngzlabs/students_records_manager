@@ -4,32 +4,26 @@ All notable changes to the Student Records Manager are recorded here,
 in reverse chronological order. Each entry must show the date, the
 contributor, and what changed - this must match the Git commit history.
 
-## [Unreleased]
+## 2026-08-06 Member 2
+- Resolved merge conflict between 'fix/menu-wording-b' and 'main'
 
-## 2026-08-0X - [Member 4 name]
-- Resolved merge conflict between `feature/print-report` and `main`
-  (both branches modified the menu integration in `main.py`)
-- Merged `feature/print-report` into `main` via reviewed Pull Request
 
-## 2026-08-0X - [Member 3 name]
+
+## 2026-08-06 - Member 3 
 - Implemented `assign_grade()` and grading scale in `grading.py`
 - Added `average_score()` and `overall_grade()` helper functions
 - Opened Pull Request #3, reviewed by [Member 1 name]
 
-## 2026-08-0X - [Member 2 name]
+## 2026-08-06 - Member 2 
 - Implemented `record_score()` with input validation (range check, numeric check)
 - Added unit tests for `record_score()`
 - Opened Pull Request #2, reviewed by [Member 4 name]
 
-## 2026-08-0X - [Member 1 name]
+## 2026-08-06 - Member 1 
 - Initialized repository structure
 - Implemented `add_student()` with duplicate Reg. No. validation
 - Added `students.json` persistence (`load_students()`, `save_students()`)
 - Wrote initial README.md
-- Opened Pull Request #1, reviewed by [Member 2 name]
+- Opened Pull Request #1, reviewed by Member 2
 
----
-**Note to the group:** replace the placeholder names/dates above with the
-real dates from `git log`, and add a new entry every time a Pull Request is
-merged into `main`. Run `git log --pretty=format:"%ad - %an - %s" --date=short`
-to pull the exact list.
+
