@@ -39,8 +39,4 @@ contributor, and what changed - this must match the Git commit history.
 - Wrote initial README.md
 - Opened Pull Request #1, reviewed by [Member 2 name]
 
----
-**Note to the group:** replace the placeholder names/dates above with the
-real dates from `git log`, and add a new entry every time a Pull Request is
-merged into `main`. Run `git log --pretty=format:"%ad - %an - %s" --date=short`
-to pull the exact list.
+
