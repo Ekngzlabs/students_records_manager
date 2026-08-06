@@ -50,7 +50,7 @@ def add_student(students, reg_no, name):
     if not reg_no or not name:
         return False, "Registration number and name cannot be empty."
 
-     if not is_valid_reg_no(reg_no):
+    if not is_valid_reg_no(reg_no):
         return False, (
             "Invalid Reg. No. format. Expected something like BIT/0012/2025 "
             "(institute code / number / year)."
