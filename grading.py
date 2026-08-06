@@ -32,7 +32,7 @@ def average_score(scores: dict):
     """Return the average of a student's recorded scores, or 0.0 if none."""
     if not scores:
         return 0.0
-    return sum(scores.values()) / len(scores)
+    return sum(scores.values()) / len(scores) # formula for true division
 
 
 def overall_grade(scores: dict):
