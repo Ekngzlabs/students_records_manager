@@ -42,7 +42,7 @@ def print_report(students, reg_no):
     return report_text
 
 
-def print_all_reports(students):
+def print_all_reports(students): # for overall students combined report
     """Print report cards for every student currently on record."""
     if not students:
         print("No students on record yet.")
